@@ -1,0 +1,26 @@
+# Variables de entorno y secretos (NO subir al repositorio)
+.env
+.env.*
+!.venv/.env.example
+
+# Entornos virtuales de Python
+.venv/
+venv/
+ENV/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Archivos de PyCharm / IDEs
+.idea/
+*.iml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
